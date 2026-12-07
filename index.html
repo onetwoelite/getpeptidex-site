@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PeptiDex — 31 Evidence-Graded Peptide Reference Cards</title>
+<meta name="description" content="One page per peptide: mechanism, what has really been studied, regulatory status, safety cautions and an honest evidence check. Instant digital access.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://getpeptidex.com/">
+<link rel="alternate" hreflang="en" href="https://getpeptidex.com/">
+<link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/">
+<style>
+:root{--navy:#0b2239;--navy2:#16456e;--teal:#0e9aa7;--cy:#6fe3ea;--bg:#f6f8fa;--ink:#14202b;--mut:#51606e;--gold:#ffc83d;--red:#d1453b;--grn:#2f9e6b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5;padding-bottom:70px}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}.narrow{max-width:760px;margin:0 auto;padding:0 20px}
+.top{background:var(--navy);color:#fff;text-align:center;font-size:13px;padding:9px 12px;font-weight:600;letter-spacing:.02em}.top b{color:var(--gold)}
+nav.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-weight:800;font-size:20px;letter-spacing:-.5px}.logo span{color:var(--teal)}
+.btn{display:inline-block;background:linear-gradient(180deg,#14b8a6,#0e9aa7);color:#fff;text-decoration:none;font-weight:800;font-size:18px;padding:17px 30px;border-radius:12px;box-shadow:0 8px 22px #0e9aa755;text-align:center;border:0;cursor:pointer;transition:.15s}.btn:hover{transform:translateY(-2px)}
+.btn.big{width:100%;max-width:520px;font-size:20px}.btn.ghost{background:#fff;color:var(--navy);box-shadow:none;border:2px solid var(--navy)}
+.hero{background:radial-gradient(900px 500px at 80% 0,#e5f7f8,transparent),var(--bg);padding:20px 0 54px;text-align:center}
+.pill{display:inline-block;background:#fff;border:1px solid #cfe3e6;color:var(--teal);font-weight:700;font-size:12px;letter-spacing:.12em;padding:6px 14px;border-radius:99px;text-transform:uppercase}
+h1{font-size:clamp(32px,5.4vw,56px);line-height:1.05;letter-spacing:-1.5px;margin:16px auto 14px;max-width:880px;color:var(--navy)}h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:19px;color:var(--mut);max-width:680px;margin:0 auto 22px}
+.mock{position:relative;height:380px;max-width:760px;margin:10px auto 24px}.mock img{position:absolute;border-radius:10px;box-shadow:0 18px 40px #0b223955;border:1px solid #d6dee5;background:#fff}
+.mock .a{width:250px;left:6%;top:30px;transform:rotate(-8deg)}.mock .b{width:250px;right:6%;top:30px;transform:rotate(8deg)}.mock .c{width:270px;left:50%;margin-left:-135px;top:0;z-index:2}
+.price{display:flex;gap:14px;justify-content:center;align-items:baseline;margin:6px 0 14px}.price s{color:#8a97a3;font-size:24px}.price b{font-size:52px;color:var(--navy);letter-spacing:-2px}.price span{color:var(--mut)}
+.trust{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:16px;font-weight:600}
+section{padding:60px 0}.alt{background:var(--bg)}h2{font-size:clamp(26px,4vw,38px);letter-spacing:-1px;line-height:1.1;margin:0 0 10px;color:var(--navy);text-align:center}.sub{text-align:center;color:var(--mut);max-width:640px;margin:0 auto 32px;font-size:17px}
+.samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.samples img{border-radius:10px;box-shadow:0 10px 26px #0b223935;border:1px solid #dbe3ea}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.tile{background:#fff;border:1px solid #dfe5eb;border-radius:14px;padding:20px}.tile h3{margin:0 0 6px;font-size:17px;color:var(--navy)}.tile p{margin:0;color:var(--mut);font-size:15px}.tile .ic{font-size:26px;margin-bottom:8px}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:720px){.vs{grid-template-columns:1fr}.mock{height:300px}.mock img{width:150px!important}.mock .c{width:180px!important;margin-left:-90px!important}}
+.vs div{border-radius:14px;padding:22px}.vs .no{background:#fdeceb;border:1px solid #f4c3bf}.vs .yes{background:#e8f7f0;border:1px solid #b9e3cf}.vs h3{margin:0 0 10px}.vs ul{padding-left:20px;margin:0}.vs li{margin:6px 0}
+.list{list-style:none;padding:0;margin:0 auto;max-width:620px}.list li{padding:11px 0 11px 34px;border-bottom:1px solid #e6ebf0;position:relative;font-size:17px}.list li:before{content:"✓";position:absolute;left:4px;color:var(--grn);font-weight:900}
+.bonus{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.bonus .tile{text-align:center;border-top:4px solid var(--gold)}.bonus .tag{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--teal)}.bonus .val{margin-top:10px;font-size:13px;color:var(--mut)}.bonus .val s{margin-right:6px}.bonus .val b{color:var(--grn)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;align-items:stretch}.plan{background:#fff;border:2px solid #dfe5eb;border-radius:18px;padding:26px;display:flex;flex-direction:column}.plan.pro{border-color:var(--teal);box-shadow:0 20px 50px #0e9aa733;position:relative}.plan .rib{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;font-size:12px;font-weight:800;letter-spacing:.1em;padding:5px 14px;border-radius:99px}
+.plan h3{margin:0;font-size:22px;color:var(--navy)}.plan .pr{margin:10px 0}.plan .pr s{color:#8a97a3}.plan .pr b{font-size:44px;letter-spacing:-1.5px;color:var(--navy)}.plan ul{list-style:none;padding:0;margin:8px 0 22px;flex:1}.plan li{padding:6px 0 6px 26px;position:relative;font-size:15px}.plan li:before{content:"✓";position:absolute;left:0;color:var(--grn);font-weight:900}
+.guar{display:flex;gap:24px;align-items:center;background:var(--navy);color:#fff;border-radius:20px;padding:30px;max-width:820px;margin:0 auto}.guar .seal{flex:0 0 110px;height:110px;border-radius:50%;background:radial-gradient(circle,#ffe08a,#e0a418);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#3a2a00;font-weight:900;text-align:center;line-height:1}.guar .seal b{font-size:38px}.guar h3{margin:0 0 6px;font-size:24px}.guar p{margin:0;color:#c5d9e8}
+@media(max-width:600px){.guar{flex-direction:column;text-align:center}}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.step{text-align:center}.step .n{width:46px;height:46px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;font-size:20px}
+details{background:#fff;border:1px solid #dfe5eb;border-radius:12px;margin:10px 0;padding:0}summary{cursor:pointer;font-weight:700;padding:16px 18px;list-style:none;color:var(--navy)}summary::-webkit-details-marker{display:none}summary:after{content:"+";float:right;font-size:22px;color:var(--teal)}details[open] summary:after{content:"–"}details p{margin:0;padding:0 18px 16px;color:var(--mut)}
+.disc{background:#fff4e0;border:1px solid #f0cf94;color:#6b4a0f;border-radius:12px;padding:16px 18px;font-size:14px}
+footer{background:var(--navy);color:#9fb8cb;padding:36px 0;font-size:13px;text-align:center}footer a{color:#c5d9e8}
+.lang{font-size:13px;font-weight:700;color:var(--mut);border:1px solid #cfdbe3;border-radius:8px;padding:5px 9px;background:#fff}.lang a{text-decoration:none;color:var(--teal)}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dfe5eb;padding:10px 14px;display:flex;justify-content:center;gap:14px;align-items:center;z-index:30;box-shadow:0 -6px 20px #0001}.sticky .btn{padding:12px 24px;font-size:16px}.sticky span{font-weight:700;color:var(--navy)}.sticky s{color:#8a97a3;margin-right:6px}
+.modal{position:fixed;inset:0;background:#0b2239cc;display:none;align-items:center;justify-content:center;padding:16px;z-index:50}.modal.show{display:flex}.box{background:#fff;border-radius:20px;max-width:520px;width:100%;overflow:hidden}.box .h{background:var(--navy);color:var(--gold);text-align:center;font-weight:800;padding:14px;letter-spacing:.06em;font-size:14px}.box .b{padding:26px;text-align:center}.box h3{font-size:25px;margin:0 0 10px;color:var(--navy)}.box ul{text-align:left;list-style:none;padding:0;margin:14px auto 18px;max-width:340px}.box li{padding:3px 0 3px 24px;position:relative;font-size:15px}.box li:before{content:"✓";position:absolute;left:0;color:var(--grn);font-weight:900}.box a.no{display:block;margin-top:12px;color:var(--mut);font-size:14px}
+@media(max-width:480px){.sticky span{font-size:14px}.sticky .btn{padding:10px 16px;font-size:15px;white-space:nowrap}.lead{font-size:17px}.top{font-size:12px}}
+</style></head><body>
+
+<div class="top">🚀 <b>LAUNCH PRICING</b> — 50% off while the first edition is new · 7-day money-back guarantee</div><!-- CONFIG: change copy/limit to match reality; do not claim scarcity you don't enforce -->
+
+<header class="hero"><div class="wrap">
+<nav class="nav"><div class="logo">Pepti<span>Dex</span></div><div style="display:flex;gap:14px;align-items:center"><a href="#plans" style="font-weight:700;text-decoration:none;color:var(--teal)">See plans →</a><span class="lang"><b>EN</b> | <a href="/es/" hreflang="es" lang="es">ES</a></span></div></nav>
+<span class="pill">Evidence-graded quick reference</span>
+<h1>31 Peptide Reference Cards to find <em>the real answer</em> in seconds</h1>
+<p class="lead">One clean page per peptide: how it works, what has actually been studied, regulatory status, safety cautions — and an honest evidence check. No hype, no forum guesswork.</p>
+<div class="mock"><img class="a" src="assets/pg13-13.jpg" alt="Tesamorelin reference card"><img class="b" src="assets/pg20-20.jpg" alt="BPC-157 reference card"><img class="c" src="assets/pg5-05.jpg" alt="Semaglutide reference card"></div>
+<div class="price"><s>$54</s><b>$27</b><span>USD · one-time · lifetime access</span></div>
+<a class="btn big" href="#plans" data-cta="cards">GET INSTANT ACCESS — $27</a>
+<div class="trust"><span>🔒 Secure checkout</span><span>💳 Cards · PayPal</span><span>↩️ 7-day refund</span><span>⚡ Instant PDF delivery</span></div>
+</div></header>
+
+<section><div class="wrap"><h2>See what a card looks like inside</h2><p class="sub">Every card follows the same layout, so you can compare compounds at a glance. Print them, or keep them on your phone.</p>
+<div class="samples"><img src="assets/pg5-05.jpg" alt="Sample card" loading="lazy"><img src="assets/pg13-13.jpg" alt="Sample card" loading="lazy"><img src="assets/pg22-22.jpg" alt="Sample card" loading="lazy"><img src="assets/pg28-28.jpg" alt="Sample card" loading="lazy"></div></div></section>
+
+<section class="alt"><div class="wrap"><h2>Built for people who want facts, fast</h2><p class="sub">For students, coaches, nutrition and fitness professionals, writers, and curious people who want to understand the science before making health decisions.</p>
+<div class="cols">
+<div class="tile"><div class="ic">⚡</div><h3>Look things up in seconds</h3><p>Find mechanism, status and cautions on a single page instead of digging through ten sources.</p></div>
+<div class="tile"><div class="ic">🔬</div><h3>Evidence meter on every card</h3><p>A 4-level grade shows whether a claim rests on approved-drug trials or on animal studies.</p></div>
+<div class="tile"><div class="ic">🛡️</div><h3>Safety &amp; regulatory first</h3><p>FDA / other regulators / anti-doping status and key cautions are never buried.</p></div>
+<div class="tile"><div class="ic">📱</div><h3>Works on every device</h3><p>Print-ready PDF in Letter size; read on phone, tablet or desktop.</p></div></div></div></section>
+
+<section><div class="wrap"><div class="vs"><div class="no"><h3>❌ Without the cards</h3><ul><li>Hours lost across papers, PDFs and forum threads</li><li>Marketing claims mixed with real data</li><li>Hard to tell approved drugs from lab chemicals</li><li>No way to compare compounds quickly</li></ul></div>
+<div class="yes"><h3>✅ With the cards</h3><ul><li>Any of 31 peptides on one standardised page</li><li>Clear evidence grade and “reality check” on each</li><li>Approved vs. investigational vs. unapproved — spelled out</li><li>Pointers to the primary papers so you can verify</li></ul></div></div></div></section>
+
+<section class="alt"><div class="narrow"><h2>Here is exactly what you get</h2><p class="sub">Delivered to your inbox seconds after checkout.</p>
+<ul class="list"><li>31 one-page peptide reference cards (PDF, 36 pages)</li><li>A–Z finder, category index and approved-vs-investigational overview</li><li>Mechanism, studied uses, half-life, status and safety on every card</li><li>“Evidence reality check” and verification pointers on every card</li><li>Print-ready Letter-size layout</li><li>Free updates as new cards and status changes are added</li></ul>
+<div style="text-align:center;margin-top:26px"><a class="btn big" href="#plans" data-cta="cards">GET INSTANT ACCESS — $27</a></div></div></section>
+
+<section><div class="wrap"><h2>🎁 5 bonus guides included</h2><p class="sub">Everything you need to read the cards critically.</p>
+<div class="bonus">
+<div class="tile"><div class="tag">BONUS #1</div><h3>Goal Index &amp; Selection Flowchart</h3><p>Which card to read for your question.</p><div class="val"><s>$9</s><b>FREE</b></div></div>
+<div class="tile"><div class="tag">BONUS #2</div><h3>Safe Consultation Checklist</h3><p>What to ask a clinician or pharmacist.</p><div class="val"><s>$9</s><b>FREE</b></div></div>
+<div class="tile"><div class="tag">BONUS #3</div><h3>Acronyms &amp; Abbreviations Guide</h3><p>The jargon, in plain English.</p><div class="val"><s>$9</s><b>FREE</b></div></div>
+<div class="tile"><div class="tag">BONUS #4</div><h3>Guide to Finding Scientific Evidence</h3><p>Verify any claim in ten minutes.</p><div class="val"><s>$9</s><b>FREE</b></div></div>
+<div class="tile"><div class="tag">BONUS #5</div><h3>Regulatory Status Primer</h3><p>Approved, compounded, “research only” explained.</p><div class="val"><s>$9</s><b>FREE</b></div></div></div></div></section>
+
+<section class="alt" id="plans"><div class="wrap"><h2>Choose your plan</h2><p class="sub">One-time payment · lifetime access · no subscription</p>
+<div class="plans">
+<div class="plan"><h3>Reference Cards</h3><div style="color:var(--mut);font-size:14px">The PDF reference</div><div class="pr"><s>$54</s> <b>$27</b></div><ul><li>31 peptide reference cards (PDF)</li><li>A–Z finder &amp; category index</li><li>All 5 bonus guides</li><li>Free card updates</li></ul><a class="btn" href="#plans" data-checkout="CHECKOUT_CARDS_URL_EN" data-cta="cards" id="buyCards">GET THE CARDS — $27</a></div>
+<div class="plan pro"><div class="rib">MOST COMPLETE</div><h3>Cards + Pro Library</h3><div style="color:var(--mut);font-size:14px">PDF + searchable web library</div><div class="pr"><s>$94</s> <b>$47</b></div><ul><li><b>Everything in Reference Cards</b></li><li>Searchable web library on phone &amp; desktop</li><li>Filter by category, evidence level, regulatory status</li><li>Side-by-side compare (up to 3)</li><li>Concentration &amp; unit calculator (lab/pharmacy arithmetic)</li><li>Lifetime access + new cards first</li></ul><a class="btn" href="#plans" data-checkout="CHECKOUT_PRO_URL_EN" data-cta="pro">GET CARDS + PRO — $47</a></div></div>
+<p style="text-align:center;color:var(--mut);font-size:14px;margin-top:20px">🔒 Secure checkout · Visa · Mastercard · Amex · PayPal · 7-day money-back guarantee</p></div></section>
+
+<section><div class="wrap"><div class="guar"><div class="seal"><b>7</b>DAY<br>GUARANTEE</div><div><h3>Unconditional 7-day guarantee</h3><p>If the cards aren't useful to you, email us within 7 days of purchase and we'll refund 100% — no forms, no questions.</p></div></div></div></section>
+
+<section class="alt"><div class="wrap"><h2>Start in minutes</h2><p class="sub">&nbsp;</p><div class="steps"><div class="step"><div class="n">1</div><h3>Choose a plan</h3><p>Pay securely in seconds.</p></div><div class="step"><div class="n">2</div><h3>Get your access</h3><p>Download link lands in your inbox instantly.</p></div><div class="step"><div class="n">3</div><h3>Look things up</h3><p>Open any card whenever you need it.</p></div></div></div></section>
+
+<section><div class="narrow"><h2>Frequently asked questions</h2><p class="sub">&nbsp;</p>
+<details><summary>How do I receive the material?</summary><p>Access is emailed automatically as soon as payment is approved — usually within a minute. Everything is digital; nothing is shipped.</p></details>
+<details><summary>Is it a one-time payment or a subscription?</summary><p>One-time payment, lifetime access. $27 for Reference Cards and $47 for Cards + Pro Library. No recurring charges.</p></details>
+<details><summary>Does it tell me what dose to take?</summary><p>No. This is an educational reference. It intentionally contains no dosing, injection schedules, preparation or sourcing instructions. Medical decisions belong with a licensed clinician.</p></details>
+<details><summary>Do I need to be a medical professional?</summary><p>No. It's written in clear language for students, coaches, writers and curious readers — and is quick to scan for professionals.</p></details>
+<details><summary>Is this medical advice? Are these peptides FDA-approved?</summary><p>It is not medical advice. Some compounds (like semaglutide or tirzepatide) are approved for specific uses; many others are not approved for the uses discussed. Each card states the status.</p></details>
+<details><summary>Is the content in English?</summary><p>Yes, English with standard scientific nomenclature. Other languages may follow.</p></details>
+<details><summary>How current is the information?</summary><p>Each card shows the edition; regulatory statuses change, so every card tells you to re-check official sources. Buyers receive free updates.</p></details>
+<details><summary>How do I get a refund?</summary><p>Email <b>[support@YOURDOMAIN.com]</b> within 7 days of purchase and we'll refund 100%.</p></details>
+<details><summary>Is my payment safe?</summary><p>Checkout is handled by a PCI-compliant payment provider over encrypted SSL. We never see or store your card details.</p></details>
+<div style="text-align:center;margin-top:28px"><a class="btn big" href="#plans" data-cta="cards">GET INSTANT ACCESS — $27</a></div></div></section>
+
+<section class="alt" style="padding:36px 0"><div class="narrow"><div class="disc"><b>Medical disclaimer:</b> PeptiDex is an educational reference summarising public scientific and regulatory information. It is not medical advice and does not diagnose, treat, cure or prevent any disease. Many compounds discussed are not approved by the FDA or other regulators for the uses described. Always consult a licensed healthcare professional. Information may be out of date; verify with primary sources. Individual outcomes vary. This site is not affiliated with or endorsed by Meta, Facebook, Instagram or Google.</div></div></section>
+
+<footer><div class="wrap"><div class="logo" style="color:#fff;margin-bottom:8px">Pepti<span>Dex</span></div>[support@YOURDOMAIN.com] · <a href="#">Refund policy</a> · <a href="#">Terms</a> · <a href="#">Privacy</a><br>© 2026 — [LEGAL ENTITY NAME] · [ADDRESS/REGISTRATION]<br><span style="opacity:.7">Payments processed by [CHECKOUT PROVIDER]</span></div></footer>
+
+<div class="sticky"><span><s>$54</s>$27 launch price</span><a class="btn" href="#plans" data-cta="cards">Get access</a></div>
+
+<!-- Upsell interstitial: shown when the $27 button is clicked, offers Pro for $20 more. Replace hrefs with real checkout URLs. -->
+<div class="modal" id="up"><div class="box"><div class="h">⏳ WAIT — ONE-TIME UPGRADE OFFER</div><div class="b"><h3>Add the Pro Library for just <span style="color:var(--teal)">$20 more</span></h3><p style="color:var(--mut);margin:0">Get the Cards <b>+</b> the searchable web library for <s>$94</s> <b>$47</b>.</p><ul><li>Search &amp; filter every card</li><li>Compare up to 3 side by side</li><li>Concentration &amp; unit calculator</li><li>Lifetime access + new cards first</li></ul><a class="btn big" href="#plans" data-checkout="CHECKOUT_PRO_URL_EN">YES! Upgrade me — $47</a><a class="no" href="#plans" data-checkout="CHECKOUT_CARDS_URL_EN" id="noThanks">No thanks, just the cards for $27</a></div></div></div>
+<script>
+// Upsell modal on the $27 button only
+document.getElementById('buyCards').addEventListener('click',function(e){e.preventDefault();document.getElementById('up').classList.add('show')});
+document.getElementById('up').addEventListener('click',function(e){if(e.target.id==='up')this.classList.remove('show')});
+</script>
+<div id="soon" role="status" style="display:none;position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:9999;background:#0b2239;color:#fff;padding:14px 20px;border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.3);font-weight:700;max-width:92vw;text-align:center">Checkout opening soon — buying is not open yet. Check back shortly.</div>
+<script>
+// Checkout not live yet: every buy button shows a notice instead of leaving the page
+document.querySelectorAll("[data-checkout]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();e.stopImmediatePropagation();var m=document.getElementById("up");if(m)m.classList.remove("show");var t=document.getElementById("soon");t.style.display="block";clearTimeout(window._st);window._st=setTimeout(function(){t.style.display="none"},4000);document.getElementById("plans").scrollIntoView({behavior:"smooth"});},true)});
+</script></body></html>
