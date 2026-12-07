@@ -48,4 +48,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/privacidad.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/privacy.html"/>
   </url>
+  <url>
+    <loc>https://getpeptidex.com/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/blog/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/blog/what-are-peptides.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/blog/what-are-peptides.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/blog/que-son-los-peptidos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/blog/what-are-peptides.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/blog/que-son-los-peptidos.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/blog/what-are-peptides.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/blog/que-son-los-peptidos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/blog/what-are-peptides.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/blog/peptide-cheat-sheet.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/blog/bpc-157-side-effects-and-evidence.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/blog/are-peptides-safe.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/blog/retatrutida-que-se-sabe.html</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
 </urlset>
