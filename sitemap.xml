@@ -12,4 +12,40 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/"/>
   </url>
+  <url>
+    <loc>https://getpeptidex.com/refund.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/reembolso.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/refund.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/reembolso.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/reembolso.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/refund.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/terminos.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/terminos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/terms.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://getpeptidex.com/es/privacidad.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getpeptidex.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getpeptidex.com/es/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getpeptidex.com/privacy.html"/>
+  </url>
 </urlset>
